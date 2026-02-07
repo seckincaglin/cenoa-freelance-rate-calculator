@@ -2,7 +2,7 @@
 
 A beautiful, single-page calculator to help freelancers determine what they should charge based on their desired income, expenses, working hours, and target market.
 
-**Live Demo:** [Coming soon]
+**Live Demo:** [https://freelance-rate-calculator-alpha.vercel.app](https://freelance-rate-calculator-alpha.vercel.app)
 
 ## 🎯 Purpose
 
